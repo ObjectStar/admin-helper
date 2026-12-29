@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "app": "AdminHelper",
+  "activeProfileId": "default",
+  "profiles": [
+    {
+      "id": "default",
+      "name": "Основний профіль",
+      "folders": [
+        {
+          "id": "folder-replies",
+          "name": "Відповіді",
+          "sections": [
+            {
+              "id": "section-general",
+              "name": "Загальні",
+              "categories": [
+                {
+                  "id": "category-main",
+                  "name": "Основні",
+                  "entries": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "folder-cheatsheets",
+          "name": "Шпаргалки",
+          "sections": [
+            {
+              "id": "section-main",
+              "name": "Загальне",
+              "categories": [
+                {
+                  "id": "category-main-cheats",
+                  "name": "Основні",
+                  "entries": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "folder-manual",
+          "name": "Мануал і документація",
+          "sections": [
+            {
+              "id": "section-main-docs",
+              "name": "Загальне",
+              "categories": [
+                {
+                  "id": "category-main-docs",
+                  "name": "Основні",
+                  "entries": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "alwaysOnTop": true,
+    "autoSave": true,
+    "autoTrimSpaces": true,
+    "fontScale": 1.0,
+    "uiScale": 1.0,
+    "theme": "dark",
+    "characterLimit": 2000,
+    "screenshotFolder": "",
+    "colors": {
+      "writingText": "#E5E7EB",
+      "highlightBg": "#FACC15",
+      "highlightText": "#111827"
+    },
+    "formattingRules": {
+      "preserveLineBreaks": true,
+      "trimTrailingSpaces": true,
+      "collapseRepeatedSpaces": true
+    },
+    "appearanceDraft": {
+      "hasPendingChanges": false,
+      "before": null,
+      "after": null
+    }
+  },
+  "hotkeys": [],
+  "trash": [],
+  "undoHistory": [],
+  "updatedAt": "2026-12-29T15:02:00Z"
+}

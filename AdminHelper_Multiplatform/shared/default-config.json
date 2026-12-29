@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "app": "AdminHelper",
+  "activeProfileId": "default",
+  "profiles": [
+    {
+      "id": "default",
+      "name": "Основний профіль",
+      "folders": [
+        {
+          "id": "folder-replies",
+          "name": "Відповіді",
+          "sections": [
+            {
+              "id": "section-general",
+              "name": "Загальні",
+              "categories": [
+                {
+                  "id": "category-main",
+                  "name": "Основні",
+                  "entries": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "alwaysOnTop": true,
+    "autoSave": true,
+    "autoTrimSpaces": true,
+    "fontScale": 1.0,
+    "uiScale": 1.0,
+    "theme": "dark",
+    "characterLimit": 2000
+  },
+  "hotkeys": [],
+  "trash": [],
+  "updatedAt": "2026-12-29T12:00:00Z"
+}

@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Admin Helper data v2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "app",
+    "activeProfileId",
+    "profiles",
+    "settings",
+    "hotkeys",
+    "trash",
+    "updatedAt"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "app": {
+      "const": "AdminHelper"
+    },
+    "activeProfileId": {
+      "type": "string"
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/profile"
+      }
+    },
+    "settings": {
+      "type": "object",
+      "required": [
+        "alwaysOnTop",
+        "autoSave",
+        "autoTrimSpaces",
+        "fontScale",
+        "uiScale",
+        "theme",
+        "characterLimit"
+      ],
+      "properties": {
+        "alwaysOnTop": {
+          "type": "boolean"
+        },
+        "autoSave": {
+          "type": "boolean"
+        },
+        "autoTrimSpaces": {
+          "type": "boolean"
+        },
+        "fontScale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "uiScale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "theme": {
+          "type": "string"
+        },
+        "characterLimit": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "screenshotFolder": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "hotkeys": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "action",
+          "keys",
+          "enabled",
+          "priority"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "keys": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "priority": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "trash": {
+      "type": "array"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "$defs": {
+    "profile": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "folders"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "folders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/folder"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "folder": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "sections"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "categories"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/category"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "category": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "entries"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entry"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "color": {
+          "type": "string"
+        },
+        "highlightColor": {
+          "type": "string"
+        },
+        "hotkey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
